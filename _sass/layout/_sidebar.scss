@@ -316,16 +316,10 @@
   }
 
   .author__affiliation {
-    display: flex;
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    column-gap: 0.35em;
     align-items: baseline;
-
-    > i {
-      flex-shrink: 0;
-    }
-
-    > div {
-      min-width: 0;
-    }
   }
 
   a {
