@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://nicolehufnagel.github.io/sitemap.xml
+Sitemap: https://nicolehufnagel.github.io/sitemap.txt
