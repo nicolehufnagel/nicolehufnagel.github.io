@@ -17,6 +17,8 @@ repository: "nicolehufnagel/nicolehufnagel.github.io"
 # Site Author
 author:
   avatar: "Nicole (3).jpg"
+  avatar_credit: "Gina Reinholz Portraits"
+  avatar_credit_url: "https://www.ginareinholz.com/"
   name: "Dr. Nicole Hufnagel"
   pronouns: "she/her"
   bio: "Postdoctoral Researcher"
