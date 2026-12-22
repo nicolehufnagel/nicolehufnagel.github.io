@@ -12,11 +12,36 @@ redirect_from:
 
 I am a postdoctoral researcher at the Chair of Financial and Actuarial Mathematics at Heinrich Heine University Düsseldorf. I joined the chair in September 2023 after completing my PhD at TU Dortmund University.
 
-## Research Interest
-
-- Machine Learning for finance
-- (Self-similar) stochastic processes (e.g., interacting particle systems)
-- Statistics for stochastic processes
+<section class="research-topics" aria-labelledby="research-interest">
+  <h2 id="research-interest">Research Interest</h2>
+  <div class="research-topics__grid">
+    <div class="research-topics__group">
+      <h3>Stochastic Processes</h3>
+      <ul>
+        <li>Diffusion processes</li>
+        <li>Interacting particle systems</li>
+        <li>Bessel processes</li>
+        <li>Schramm–Loewner evolutions</li>
+      </ul>
+    </div>
+    <div class="research-topics__group">
+      <h3>Statistics</h3>
+      <ul>
+        <li>Gaussian quasi-likelihood</li>
+        <li>Martingale estimator</li>
+        <li>Monte Carlo simulations</li>
+      </ul>
+    </div>
+    <div class="research-topics__group">
+      <h3>Applications</h3>
+      <ul>
+        <li>Financial mathematics</li>
+        <li>Physics</li>
+        <li>Machine learning</li>
+      </ul>
+    </div>
+  </div>
+</section>
 
 ## Research overview
 
