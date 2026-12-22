@@ -7,7 +7,13 @@
 <div itemscope itemtype="http://schema.org/Person">
 
   <div class="author__avatar">
-    {% if author.avatar contains "://" %}
+    {% if page.profile_portrait %}
+      {% assign portrait_path = '/images/Nicole (' | append: page.profile_portrait | append: ').jpg' %}
+      {% assign portrait_preview = '/images/portraits/nicole-' | append: page.profile_portrait | append: '.webp' %}
+      {% assign portrait_preview_file = site.static_files | where: 'path', portrait_preview | first %}
+      <img src="{% if portrait_preview_file %}{{ portrait_preview | relative_url }}{% else %}{{ portrait_path | relative_url | replace: ' ', '%20' }}{% endif %}"
+           class="author__avatar" alt="{{ author.name | escape }}" fetchpriority="high" />
+    {% elsif author.avatar contains "://" %}
     	<img src="{{ author.avatar }}" alt="{{ author.name }}"  fetchpriority="high" />
     {% else %}
     	<img src="{{ author.avatar | prepend: "/images/" | prepend: base_path }}" class="author__avatar" alt="{{ author.name }}"  fetchpriority="high" />

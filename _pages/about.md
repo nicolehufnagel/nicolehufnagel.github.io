@@ -2,6 +2,7 @@
 permalink: /
 title: "Research Interest"
 author_profile: true
+profile_portrait: 3
 redirect_from:
   - /about/
   - /about.html

@@ -15,11 +15,8 @@ main:
     url: /talks/    
 
   - title: "Teaching"
-    url: /teaching/    
-    
-  - title: "Portfolio"
-    url: /portfolio/  
-    
+    url: /teaching/
+
   - title: "CV"
     url: /cv/
 
