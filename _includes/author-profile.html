@@ -18,15 +18,15 @@
     {% else %}
     	<img src="{{ author.avatar | prepend: "/images/" | prepend: base_path }}" class="author__avatar" alt="{{ author.name }}"  fetchpriority="high" />
     {% endif %}
+    {% if author.avatar_credit and author.avatar_credit_url %}
+      <p class="author__photo-credit">Photo: <a href="{{ author.avatar_credit_url | escape }}">{{ author.avatar_credit | escape }}</a></p>
+    {% endif %}
   </div>
 
   <div class="author__content">
     <h3 class="author__name">{{ author.name }}</h3>
     {% if author.pronouns %}<p class="author__pronouns">{{ author.pronouns }}</p>{% endif %}
     {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
-    {% if author.avatar_credit and author.avatar_credit_url %}
-      <p class="author__photo-credit">Photo: <a href="{{ author.avatar_credit_url | escape }}">{{ author.avatar_credit | escape }}</a></p>
-    {% endif %}
   </div>
 
   <div class="author__urls-wrapper">

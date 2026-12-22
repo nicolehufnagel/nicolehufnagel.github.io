@@ -155,9 +155,10 @@
 
 .author__avatar {
   grid-row: span 2;
+  max-width: 500px;
 
   img {
-    max-width: 500px;
+    display: block;
     aspect-ratio: 1 / 1;
     object-fit: cover;
     border-radius: 50%;
@@ -170,7 +171,7 @@
 }
 
 .sidebar .author__photo-credit {
-  margin: 0.4em 0 0.65em;
+  margin: 0.35em 0 0;
 
   a {
     text-decoration: underline;
