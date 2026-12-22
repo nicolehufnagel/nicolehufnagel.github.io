@@ -7,31 +7,33 @@ profile_portrait: 2
 ---
 
 <div class="teaching">
-  {% for certificate in site.data.teaching.certificates %}
-  <section class="teaching-certificate" aria-labelledby="{{ certificate.id | escape }}">
-    <h2 id="{{ certificate.id | escape }}">{{ certificate.label | escape }}</h2>
-    <p class="teaching-certificate__title">{{ certificate.title | escape }}</p>
-    <p class="teaching-certificate__hours"><strong>{{ certificate.hours }} hours</strong> {{ certificate.description | escape }}</p>
+  <div class="teaching__highlights">
+    {% for certificate in site.data.teaching.certificates %}
+    <section class="teaching-certificate" aria-labelledby="{{ certificate.id | escape }}">
+      <h2 id="{{ certificate.id | escape }}">{{ certificate.label | escape }}</h2>
+      <p class="teaching-certificate__title">{{ certificate.title | escape }}</p>
+      <p class="teaching-certificate__hours"><strong>{{ certificate.hours }} hours</strong> {{ certificate.description | escape }}</p>
 
-    <details class="teaching-certificate__details">
-      <summary>{{ certificate.details_label | escape }}</summary>
-      <dl class="teaching-certificate__qualifications">
-        {% for course in certificate.courses %}
-        <div>
-          <dt>{{ course.term | escape }}</dt>
-          <dd>{{ course.title | escape }}</dd>
-        </div>
-        {% endfor %}
-      </dl>
-    </details>
-  </section>
-  {% endfor %}
+      <details class="teaching-certificate__details">
+        <summary>{{ certificate.details_label | escape }}</summary>
+        <dl class="teaching-certificate__qualifications">
+          {% for course in certificate.courses %}
+          <div>
+            <dt>{{ course.term | escape }}</dt>
+            <dd>{{ course.title | escape }}</dd>
+          </div>
+          {% endfor %}
+        </dl>
+      </details>
+    </section>
+    {% endfor %}
 
-  <section class="teaching-award" aria-labelledby="teaching-award-title">
-    <h2 id="teaching-award-title">2026 Teaching Award</h2>
-    <p>Faculty of Mathematics and Natural Sciences, Heinrich Heine University Düsseldorf</p>
-    <p>In recognition of designing and coordinating projects for Financial Mathematics II.</p>
-  </section>
+    <section class="teaching-award" aria-labelledby="teaching-award-title">
+      <h2 id="teaching-award-title">2026 Teaching Award</h2>
+      <p>Faculty of Mathematics and Natural Sciences, Heinrich Heine University Düsseldorf</p>
+      <p>In recognition of designing and coordinating projects for Financial Mathematics II.</p>
+    </section>
+  </div>
 
   {% for section in site.data.teaching.sections %}
   <section aria-labelledby="{{ section.id | escape }}">
