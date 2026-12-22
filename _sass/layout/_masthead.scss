@@ -15,6 +15,21 @@
           animation-delay: 0.15s;
   z-index: 20;
 
+  @include breakpoint($large) {
+    position: sticky;
+    font-size: 0.8rem;
+
+    .greedy-nav .visible-links a,
+    .greedy-nav .visible-links #theme-toggle > button {
+      margin-inline: 0.6em;
+      padding-block: 0.35em;
+    }
+
+    .greedy-nav .visible-links li:first-child a {
+      margin-inline-start: 0;
+    }
+  }
+
   &::after {
     content: "";
     position: absolute;

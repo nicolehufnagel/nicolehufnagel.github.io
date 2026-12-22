@@ -15,7 +15,8 @@ html {
   }
 
   @include breakpoint($large) {
-    font-size: 250%;
+    --desktop-masthead-offset: 2.6rem;
+    font-size: 312.5%;
   }
 
   -webkit-text-size-adjust: 100%;

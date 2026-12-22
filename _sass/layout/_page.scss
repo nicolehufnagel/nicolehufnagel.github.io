@@ -11,11 +11,12 @@
   animation-delay: 0.35s;
 
   @include breakpoint($large) {
+    margin-top: clamp(0.75rem, 2vw, 1.25rem);
     padding-inline-end: 0;
 
     &:has(> .sidebar) {
       display: grid;
-      grid-template-columns: clamp(420px, 26vw, 460px) minmax(0, 1fr);
+      grid-template-columns: clamp(390px, 30vw, 560px) minmax(0, 1fr);
       gap: 1.25rem;
       align-items: start;
 
@@ -26,11 +27,11 @@
 
       > .sidebar {
         position: sticky;
-        top: $masthead-height;
+        top: var(--desktop-masthead-offset);
         bottom: auto;
         width: auto;
         max-width: none;
-        max-height: calc(100vh - #{$masthead-height});
+        max-height: calc(100vh - var(--desktop-masthead-offset));
         margin-inline: 0;
         padding-top: 0;
         overflow-y: auto;
