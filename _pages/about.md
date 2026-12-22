@@ -14,31 +14,33 @@ I am a postdoctoral researcher at the Chair of Financial and Actuarial Mathemati
 
 <section class="research-topics" aria-labelledby="research-interest">
   <h2 id="research-interest">Research Interest</h2>
-  <div class="research-topics__grid">
-    <div class="research-topics__group">
-      <h3>Stochastic Processes</h3>
-      <ul>
-        <li>Diffusion processes</li>
-        <li>Interacting particle systems</li>
-        <li>Bessel processes</li>
-        <li>Schramm–Loewner evolutions</li>
-      </ul>
-    </div>
-    <div class="research-topics__group">
-      <h3>Statistics</h3>
-      <ul>
-        <li>Gaussian quasi-likelihood</li>
-        <li>Martingale estimator</li>
-        <li>Monte Carlo simulations</li>
-      </ul>
-    </div>
-    <div class="research-topics__group">
-      <h3>Applications</h3>
-      <ul>
-        <li>Financial mathematics</li>
-        <li>Physics</li>
-        <li>Machine learning</li>
-      </ul>
+  <div class="research-topics__figure">
+    <div class="research-topics__grid">
+      <div class="research-topics__group">
+        <h3>Stochastic Processes</h3>
+        <ul>
+          <li>Diffusion processes</li>
+          <li>Interacting Particle Systems</li>
+          <li>Bessel process</li>
+          <li>Schramm-Loewner-Evolutions</li>
+        </ul>
+      </div>
+      <div class="research-topics__group">
+        <h3>Statistics</h3>
+        <ul>
+          <li>Gaussian quasi-likelihood</li>
+          <li>Martingale Estimator</li>
+          <li>Monte Carlo Simulations</li>
+        </ul>
+      </div>
+      <div class="research-topics__group">
+        <h3>Applications</h3>
+        <ul>
+          <li>Financial Mathematics</li>
+          <li>Physics</li>
+          <li>Machine Learning</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>

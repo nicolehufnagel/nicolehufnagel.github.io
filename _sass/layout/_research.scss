@@ -1,55 +1,57 @@
-.research-topics {
+.research-topics__figure {
   container-type: inline-size;
+  width: 100%;
+  max-width: 1065px;
 }
 
 .research-topics__grid {
   display: grid;
-  max-width: 28rem;
-  border: 2px solid #086b9f;
-  border-radius: 0.3rem;
-  overflow: hidden;
-  background: var(--global-code-background-color);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border: 0.38cqw solid #0069a6;
+  background: #fff;
+  color: #000;
+  font-family: "Times New Roman", Times, serif;
 }
 
 .research-topics__group {
   h3 {
     position: relative;
+    display: grid;
+    place-items: center;
+    block-size: 10.33cqw;
     margin: 0;
-    padding: 0.5em 0.75em;
-    background: #086b9f;
+    background: #0069a6;
     color: #fff;
-    font-size: 1em;
-    line-height: 1.2;
+    font-family: inherit;
+    font-size: 2.63cqw;
+    font-weight: 700;
+    line-height: 1;
+    white-space: nowrap;
+  }
+
+  &:not(:last-child) h3::after {
+    content: "";
+    position: absolute;
+    inset-block: -0.38cqw 0;
+    inset-inline-end: -3.4cqw;
+    z-index: 1;
+    width: 4.15cqw;
+    background: #fff;
+    clip-path: polygon(0 0, 18% 0, 100% 50%, 32% 100%, 14% 100%, 82% 50%);
   }
 
   ul {
+    min-block-size: 12.67cqw;
     margin: 0;
-    padding: 0.65em 0.75em 0.75em 1.75em;
-    overflow-wrap: anywhere;
-  }
-}
-
-@container (min-width: 850px) {
-  .research-topics__grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    padding: 1.33cqw 0.5cqw 1.33cqw 5.1cqw;
+    font-size: 2.16cqw;
+    line-height: 1.16;
+    list-style: disc outside;
   }
 
-  .research-topics__group h3 {
-    display: flex;
-    align-items: center;
-    min-height: 3.4em;
-    padding-inline-end: 1.2em;
-  }
-
-  .research-topics__group:not(:last-child) h3::after {
-    content: "";
-    position: absolute;
-    inset-inline-end: 0.35em;
-    inset-block-start: 50%;
-    width: 0.45em;
-    height: 0.45em;
-    border-block-start: 2px solid #fff;
-    border-inline-end: 2px solid #fff;
-    transform: translateY(-50%) rotate(45deg);
+  li {
+    margin: 0;
+    padding: 0;
+    white-space: nowrap;
   }
 }
