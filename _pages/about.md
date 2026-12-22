@@ -12,6 +12,12 @@ redirect_from:
 
 I am a postdoctoral researcher at the Chair of Financial and Actuarial Mathematics at Heinrich Heine University Düsseldorf. I joined the chair in September 2023 after completing my PhD at TU Dortmund University.
 
+## Research Interest
+
+- Machine Learning for finance
+- (Self-similar) stochastic processes (e.g., interacting particle systems)
+- Statistics for stochastic processes
+
 ## Research overview
 
 My research lies at the intersection of stochastic analysis, statistics, and mathematical physics. I am particularly interested in **singular diffusions and interacting particle systems**. In models such as Dyson Brownian motion, particles repel one another with a force that becomes singular as they approach each other. I study when collisions can occur and how the Hausdorff dimension of the set of collision times depends on the strength of the interaction.
