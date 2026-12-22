@@ -14,6 +14,10 @@ html {
     font-size: 200%;
   }
 
+  @include breakpoint($large) {
+    font-size: 250%;
+  }
+
   -webkit-text-size-adjust: 100%;
   -ms-text-size-adjust: 100%;
 }
