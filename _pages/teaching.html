@@ -4,3 +4,51 @@ title: "Teaching"
 permalink: /teaching/
 author_profile: true
 ---
+
+<div class="teaching">
+  <section class="teaching-certificate" aria-labelledby="teaching-certificate-title">
+    <h2 id="teaching-certificate-title">Teaching Certificate</h2>
+    <p class="teaching-certificate__title">Professional Teaching for the University</p>
+    <p class="teaching-certificate__hours"><strong>200 hours</strong> of coursework, practical training and documentation</p>
+
+    <details class="teaching-certificate__details">
+      <summary>Teaching qualifications</summary>
+      <dl class="teaching-certificate__qualifications">
+        {% for qualification in site.data.teaching.qualifications %}
+        <div>
+          <dt>{{ qualification.term | escape }}</dt>
+          <dd>{{ qualification.title | escape }}</dd>
+        </div>
+        {% endfor %}
+      </dl>
+    </details>
+  </section>
+
+  <section class="teaching-award" aria-labelledby="teaching-award-title">
+    <h2 id="teaching-award-title">2026 Teaching Award</h2>
+    <p>Faculty of Mathematics and Natural Sciences, Heinrich Heine University Düsseldorf</p>
+    <p>In recognition of designing and coordinating projects for Financial Mathematics II.</p>
+  </section>
+
+  {% for section in site.data.teaching.sections %}
+  <section aria-labelledby="{{ section.id | escape }}">
+    <h2 id="{{ section.id | escape }}">{{ section.title | escape }}</h2>
+    <table class="teaching__courses" aria-labelledby="{{ section.id | escape }}">
+      <thead>
+        <tr>
+          <th scope="col">Semester</th>
+          <th scope="col">{{ section.column | escape }}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for course in section.entries %}
+        <tr>
+          <td>{{ course.term | escape }}</td>
+          <td>{{ course.title | escape }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </section>
+  {% endfor %}
+</div>

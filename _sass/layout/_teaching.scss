@@ -1,0 +1,95 @@
+.teaching-certificate,
+.teaching-award {
+  padding: clamp(1rem, 3vw, 1.75rem);
+  margin: 1.25rem 0;
+  background: var(--global-code-background-color);
+  border: 1px solid var(--global-border-color);
+  border-radius: 0.75rem;
+
+  h2 {
+    margin-top: 0;
+  }
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.teaching-certificate {
+  border-inline-start: 0.25rem solid var(--global-base-color);
+
+  h2 {
+    font-size: 0.9rem;
+  }
+}
+
+.teaching-certificate__title {
+  margin-bottom: 0.45rem;
+  font-size: clamp(1.3rem, 2.4vw, 1.8rem);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.teaching-certificate__hours {
+  margin-bottom: 1rem;
+
+  strong {
+    white-space: nowrap;
+  }
+}
+
+.teaching-certificate__details {
+  border-top: 1px solid var(--global-border-color);
+
+  summary {
+    padding: 0.75rem 0.5rem;
+    cursor: pointer;
+    font-weight: 600;
+
+    &:hover,
+    &:focus-visible {
+      background: var(--global-bg-color);
+    }
+
+    &:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: 2px;
+    }
+  }
+}
+
+.teaching-certificate__qualifications {
+  margin: 0;
+  font-size: 0.9rem;
+
+  > div {
+    display: grid;
+    gap: 0.1rem 1rem;
+    padding: 0.6rem 0.5rem;
+    border-top: 1px solid var(--global-border-color);
+
+    @include breakpoint($small) {
+      grid-template-columns: 7rem minmax(0, 1fr);
+    }
+  }
+
+  dt {
+    font-weight: 600;
+  }
+
+  dd {
+    margin: 0;
+  }
+}
+
+.teaching__courses {
+  font-size: 0.9rem;
+
+  td {
+    vertical-align: top;
+  }
+
+  th:first-child {
+    width: 9rem;
+  }
+}
