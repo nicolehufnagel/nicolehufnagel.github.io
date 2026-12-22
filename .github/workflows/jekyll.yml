@@ -54,7 +54,7 @@ jobs:
           fi
           mkdir -p images/portraits
           for number in 1 2 3; do
-            convert "images/Nicole ($number).jpg" -auto-orient -resize '480x480>' \
+            convert "images/Nicole ($number).jpg" -auto-orient -resize '840x840>' \
               -colorspace sRGB -strip -quality 84 "images/portraits/nicole-$number.webp"
           done
       - name: Build with Jekyll
