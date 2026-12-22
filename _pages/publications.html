@@ -9,28 +9,58 @@ author_profile: true
   <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
 {% endif %}
 
-{% include base_path %}
+<ol>
+  <li>
+    N. Hufnagel, S. Andraus.
+    <a href="https://doi.org/10.1063/5.0148019">Hausdorff dimension of collision times in one-dimensional log-gases</a>.
+    <em>AIP Advances</em>, vol. 14, no. 9, 2024.
+  </li>
+  <li>
+    N. Hufnagel.
+    <a href="https://doi.org/10.17877/DE290R-23876">Limit Theorems and Statistical Inference for Bessel and Dunkl Processes</a>.
+    PhD thesis, TU Dortmund, 2022.
+  </li>
+  <li>
+    Y. Cheng, N. Hufnagel, H. Masuda.
+    <a href="https://doi.org/10.1016/j.ecosta.2022.05.003">Estimation of ergodic square-root diffusion under high-frequency sampling</a>.
+    <em>Econometrics and Statistics</em>, 2022.
+    <br>
+    Simulations are available in the R package <a href="https://cran.r-project.org/web/packages/yuima/yuima.pdf">yuima</a>
+    under <code>fitCIR</code> and <code>simCIR</code>.
+  </li>
+  <li>
+    N. Hufnagel, J. H. C. Woerner.
+    <a href="https://link.springer.com/article/10.1007/s11203-021-09250-8">Martingale estimation functions for Bessel processes</a>.
+    <em>Statistical Inference for Stochastic Processes</em>, vol. 25, pp. 337–353, 2022.
+  </li>
+</ol>
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
+<h2>Preprints</h2>
 
-
-
+<ol>
+  <li>
+    S. Andraus, N. Hufnagel, J. Małecki, V. Margarint.
+    <a href="https://arxiv.org/abs/2611.24610">Recent developments in stochastic systems with singular dynamics – a brief survey</a>.
+    arXiv:2611.24610, 2026.
+  </li>
+  <li>
+    S. Andraus, N. Hufnagel, J. Małecki, V. Margarint.
+    <a href="https://arxiv.org/abs/2610.26716">Symmetric Polynomials Method for the Multiple Loewner Chains</a>.
+    arXiv:2610.26716, 2026.
+  </li>
+  <li>
+    S. Andraus, N. Hufnagel, J. Małecki.
+    <a href="https://arxiv.org/abs/2509.24790">Collision types and times in interacting particle systems</a>.
+    arXiv:2509.24790, 2025.
+  </li>
+  <li>
+    N. Detering, N. Hufnagel, P. Krühner.
+    <a href="https://arxiv.org/abs/2509.17025">Monte Carlo on a single sample</a>.
+    arXiv:2509.17025, 2025.
+  </li>
+  <li>
+    N. Hufnagel, S. Andraus.
+    <a href="https://arxiv.org/abs/2312.05420">Collision times of multivariate Bessel processes with their Weyl chambers’ boundaries and their Hausdorff dimension</a>.
+    arXiv:2312.05420, 2023.
+  </li>
+</ol>
