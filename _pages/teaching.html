@@ -6,23 +6,25 @@ author_profile: true
 ---
 
 <div class="teaching">
-  <section class="teaching-certificate" aria-labelledby="teaching-certificate-title">
-    <h2 id="teaching-certificate-title">Teaching Certificate</h2>
-    <p class="teaching-certificate__title">Professional Teaching for the University</p>
-    <p class="teaching-certificate__hours"><strong>200 hours</strong> of coursework, practical training and documentation</p>
+  {% for certificate in site.data.teaching.certificates %}
+  <section class="teaching-certificate" aria-labelledby="{{ certificate.id | escape }}">
+    <h2 id="{{ certificate.id | escape }}">{{ certificate.label | escape }}</h2>
+    <p class="teaching-certificate__title">{{ certificate.title | escape }}</p>
+    <p class="teaching-certificate__hours"><strong>{{ certificate.hours }} hours</strong> {{ certificate.description | escape }}</p>
 
     <details class="teaching-certificate__details">
-      <summary>Teaching qualifications</summary>
+      <summary>{{ certificate.details_label | escape }}</summary>
       <dl class="teaching-certificate__qualifications">
-        {% for qualification in site.data.teaching.qualifications %}
+        {% for course in certificate.courses %}
         <div>
-          <dt>{{ qualification.term | escape }}</dt>
-          <dd>{{ qualification.title | escape }}</dd>
+          <dt>{{ course.term | escape }}</dt>
+          <dd>{{ course.title | escape }}</dd>
         </div>
         {% endfor %}
       </dl>
     </details>
   </section>
+  {% endfor %}
 
   <section class="teaching-award" aria-labelledby="teaching-award-title">
     <h2 id="teaching-award-title">2026 Teaching Award</h2>
