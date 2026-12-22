@@ -20,6 +20,15 @@
 .table-region--cv {
   @include breakpoint($large) {
     max-width: min(96%, 80ch);
+
+    &:has(> table[aria-labelledby="academic-education"]) {
+      width: min(100%, 88ch);
+      max-width: 100%;
+
+      > table {
+        width: 100%;
+      }
+    }
   }
 
   th:first-child,
