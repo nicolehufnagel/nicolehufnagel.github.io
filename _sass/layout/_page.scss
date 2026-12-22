@@ -13,7 +13,7 @@
   @include breakpoint($large) {
     &:has(> .sidebar) {
       display: grid;
-      grid-template-columns: clamp(10rem, 18vw, #{$sidebar-link-max-width}) minmax(0, 1fr);
+      grid-template-columns: clamp(210px, 20vw, #{$sidebar-link-max-width}) minmax(0, 1fr);
       gap: 1.25rem;
       align-items: start;
 
