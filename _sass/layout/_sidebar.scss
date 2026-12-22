@@ -315,6 +315,19 @@
     }
   }
 
+  .author__affiliation {
+    display: flex;
+    align-items: baseline;
+
+    > i {
+      flex-shrink: 0;
+    }
+
+    > div {
+      min-width: 0;
+    }
+  }
+
   a {
     display: block;
     margin-bottom: 5px;
