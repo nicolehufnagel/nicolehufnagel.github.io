@@ -6,3 +6,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
+
+- Machine Learning for finance
+- (Self-similar) stochastic processes (e.g., interacting particle systems)
+- Statistics for stochastic processes
