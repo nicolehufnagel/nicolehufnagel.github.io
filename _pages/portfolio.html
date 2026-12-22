@@ -4,3 +4,17 @@ title: "Portfolio"
 permalink: /portfolio/
 author_profile: true
 ---
+
+<ul class="portfolio-portraits" aria-label="Portraits of Dr. Nicole Hufnagel">
+  {% for number in (1..3) %}
+  {% assign original = '/images/Nicole (' | append: number | append: ').jpg' %}
+  {% assign preview = '/images/portraits/nicole-' | append: number | append: '.webp' %}
+  {% assign preview_file = site.static_files | where: 'path', preview | first %}
+  <li>
+    <a href="{{ original | relative_url | replace: ' ', '%20' }}" aria-label="Open portrait {{ number }} of Dr. Nicole Hufnagel in full size">
+      <img src="{% if preview_file %}{{ preview | relative_url }}{% else %}{{ original | relative_url | replace: ' ', '%20' }}{% endif %}"
+           alt="Portrait of Dr. Nicole Hufnagel" loading="lazy" decoding="async">
+    </a>
+  </li>
+  {% endfor %}
+</ul>
