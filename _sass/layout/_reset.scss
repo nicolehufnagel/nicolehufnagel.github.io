@@ -8,10 +8,10 @@ html {
   /* apply a natural box layout model to all elements */
   box-sizing: border-box;
   background-color: var(--global-bg-color);
-  font-size: 112.5%;
+  font-size: 118.75%;
 
   @include breakpoint($medium) {
-    font-size: 162.5%;
+    font-size: 175%;
   }
 
   -webkit-text-size-adjust: 100%;

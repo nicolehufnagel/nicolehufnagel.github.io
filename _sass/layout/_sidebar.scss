@@ -144,7 +144,7 @@
 
 .author__profile {
   display: grid;
-  grid-template-columns: 112px minmax(0, 1fr);
+  grid-template-columns: 120px minmax(0, 1fr);
   align-items: start;
   gap: 0.55rem 0.85rem;
 
@@ -157,7 +157,7 @@
   grid-row: span 2;
 
   img {
-    max-width: 240px;
+    max-width: 250px;
     aspect-ratio: 1 / 1;
     object-fit: cover;
     border-radius: 50%;
