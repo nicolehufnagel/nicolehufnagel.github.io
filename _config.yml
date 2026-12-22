@@ -6,7 +6,7 @@
 # Basic Site Settings
 locale: "en-US"
 site_theme: "mint"
-title: "Dr. Nicole Hufnagel | About"
+title: "Dr. Nicole Hufnagel"
 title_separator: "-"
 name: &name "Dr. Nicole Hufnagel"
 description: &description "Personal academic website of Dr. Nicole Hufnagel"
