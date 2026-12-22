@@ -144,7 +144,7 @@
 
 .author__profile {
   display: grid;
-  grid-template-columns: 120px minmax(0, 1fr);
+  grid-template-columns: min(120px, 33vw) minmax(0, 1fr);
   align-items: start;
   gap: 0.55rem 0.85rem;
 
@@ -191,7 +191,8 @@
 }
 .sidebar .author__name {
   font-family: $sans-serif;
-  font-size: $type-size-5;
+  font-size: clamp(0.82rem, 5vw, #{$type-size-5});
+  white-space: nowrap;
 }
 
 .sidebar .author__desktop {
