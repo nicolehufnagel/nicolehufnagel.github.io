@@ -22,7 +22,7 @@ redirect_from:
         <td>
           <strong>PhD in Mathematics (Dr. rer. nat.)</strong><br>
           TU Dortmund University · Chair: Stochastic and Analysis<br>
-          Thesis: Limit Theorems and Statistical Inference for Bessel and Dunkl Processes<br>
+          <span class="cv-line">Thesis: Limit Theorems and Statistical Inference for Bessel and Dunkl Processes</span><br>
           Supervisor: J. H. C. Woerner
         </td>
       </tr>
@@ -32,7 +32,7 @@ redirect_from:
           <strong>Master’s degree in Mathematics (M.Sc.)</strong><br>
           TU Dortmund University · Specialization: Stochastics<br>
           Minor subject: Computer Science<br>
-          Thesis: The one-dimensional Dunkl process
+          <span class="cv-line">Thesis: The one-dimensional Dunkl process</span>
         </td>
       </tr>
       <tr>
@@ -41,7 +41,7 @@ redirect_from:
           <strong>Bachelor’s degree in Mathematics (B.Sc.)</strong><br>
           TU Dortmund University · Specialization: Stochastics<br>
           Minor subject: Computer Science<br>
-          Thesis: Convergence rate of a realistic card shuffling method
+          <span class="cv-line">Thesis: Convergence rate of a realistic card shuffling method</span>
         </td>
       </tr>
     </tbody>
@@ -72,7 +72,7 @@ redirect_from:
         <td>03/2018 – 08/2023</td>
         <td>
           <strong>TU Dortmund University</strong><br>
-          Teaching Assistant and Research Associate (PraeDoc, later PostDoc)<br>
+          Teaching Assistant and Research Associate (PraeDoc, <span class="cv-line">later PostDoc</span>)<br>
           Organizing and leading tutorials, designing exams
         </td>
       </tr>

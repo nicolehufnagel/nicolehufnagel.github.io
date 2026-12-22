@@ -23,7 +23,8 @@
   }
 
   th:first-child,
-  td:first-child {
+  td:first-child,
+  .cv-line {
     white-space: nowrap;
   }
 }
