@@ -1,13 +1,13 @@
 .research-topics__figure {
-  width: 100%;
-  max-width: 56ch;
+  width: fit-content;
+  max-width: 100%;
   overflow-x: auto;
 }
 
 .research-topics__grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(12ch, 1fr));
-  min-width: 36ch;
+  grid-template-columns: repeat(3, max-content);
+  width: max-content;
   border: 1px solid var(--global-dark-border-color);
   background: var(--global-code-background-color);
   color: var(--global-text-color);
@@ -50,11 +50,11 @@
     padding: 0.6em 0.65em 0.7em 1.55em;
     font: inherit;
     list-style: disc outside;
-    overflow-wrap: anywhere;
   }
 
   li {
     margin: 0;
     padding: 0;
+    white-space: nowrap;
   }
 }
