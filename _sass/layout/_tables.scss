@@ -2,6 +2,21 @@
    TABLES
    ========================================================================== */
 
+.table-region {
+  width: fit-content;
+  max-width: 100%;
+  margin-bottom: 1em;
+  overflow-x: auto;
+
+  @include breakpoint($large) {
+    max-width: min(86%, 72ch);
+  }
+
+  table {
+    margin-bottom: 0;
+  }
+}
+
 table {
   margin-bottom: 1em;
   width: auto;

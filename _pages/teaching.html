@@ -36,22 +36,24 @@ profile_portrait: 2
   {% for section in site.data.teaching.sections %}
   <section aria-labelledby="{{ section.id | escape }}">
     <h2 id="{{ section.id | escape }}">{{ section.title | escape }}</h2>
-    <table class="teaching__courses" aria-labelledby="{{ section.id | escape }}">
-      <thead>
-        <tr>
-          <th scope="col">Semester</th>
-          <th scope="col">{{ section.column | escape }}</th>
-        </tr>
-      </thead>
-      <tbody>
-        {% for course in section.entries %}
-        <tr>
-          <td>{{ course.term | escape }}</td>
-          <td>{{ course.title | escape }}</td>
-        </tr>
-        {% endfor %}
-      </tbody>
-    </table>
+    <div class="table-region">
+      <table class="teaching__courses" aria-labelledby="{{ section.id | escape }}">
+        <thead>
+          <tr>
+            <th scope="col">Semester</th>
+            <th scope="col">{{ section.column | escape }}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for course in section.entries %}
+          <tr>
+            <td>{{ course.term | escape }}</td>
+            <td>{{ course.title | escape }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
   </section>
   {% endfor %}
 </div>
