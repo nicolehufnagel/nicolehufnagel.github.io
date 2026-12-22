@@ -25,10 +25,9 @@
   }
 
   &__inner-wrap {
-    @include container;
-    max-width: $site-max-width;
     @include clearfix;
-    padding: 0.5em 1em;
+    width: 100%;
+    padding: 0.5em $site-edge-padding;
     font-family: $sans-serif-narrow;
 
     nav {
