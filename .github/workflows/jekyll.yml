@@ -76,3 +76,28 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+      - name: Check the published sitemap
+        env:
+          SITE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          site_url="${SITE_URL%/}"
+          sitemap="$RUNNER_TEMP/sitemap.xml"
+          curl --fail --silent --show-error --location --retry 4 --retry-all-errors --max-time 15 \
+            --write-out 'Sitemap response: HTTP %{http_code}, %{content_type}\n' \
+            --output "$sitemap" "$site_url/sitemap.xml"
+          python3 - "$sitemap" "$site_url" <<'PY'
+          import sys
+          import xml.etree.ElementTree as ET
+
+          path, site_url = sys.argv[1:]
+          namespace = '{http://www.sitemaps.org/schemas/sitemap/0.9}'
+          root = ET.parse(path).getroot()
+          if root.tag != namespace + 'urlset':
+              raise SystemExit(f'Expected a sitemap URL set, found {root.tag!r}')
+          urls = {node.text for node in root.findall(f'{namespace}url/{namespace}loc')}
+          required = {f'{site_url}{route}' for route in ('/', '/publications/', '/talks/', '/teaching/', '/cv/')}
+          missing = required - urls
+          if missing:
+              raise SystemExit(f'Expected site URLs are absent: {sorted(missing)}')
+          print(f'Valid sitemap with {len(urls)} URLs; all main pages are present.')
+          PY
