@@ -142,16 +142,19 @@
    Author profile and links
    ========================================================================== */
 
-.author__avatar {
-  display: table-cell;
-  vertical-align: top;
-  width: 52px;
+.author__profile {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  align-items: start;
+  gap: 0.55rem 0.85rem;
 
   @include breakpoint($large) {
     display: block;
-    width: auto;
-    height: auto;
   }
+}
+
+.author__avatar {
+  grid-row: span 2;
 
   img {
     max-width: 200px;
@@ -175,18 +178,7 @@
 }
 
 .author__content {
-  display: table-cell;
-  vertical-align: top;
-  padding-left: 15px;
-  padding-right: 25px;
   line-height: 1;
-
-  @include breakpoint($large) {
-    display: block;
-    width: 100%;
-    padding-left: 0;
-    padding-right: 0;
-  }
 }
 
 .author__name {
@@ -229,11 +221,10 @@
 
 .author__urls-wrapper {
   position: relative;
-  display: table-cell;
-  vertical-align: middle;
+  grid-column: 2;
+  justify-self: start;
   font-family: $sans-serif;
   z-index: 10;
-  position: relative;
   cursor: pointer;
 
   li:last-child {
