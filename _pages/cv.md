@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 <h2 id="academic-education">Academic Education</h2>
-<div class="table-region">
+<div class="table-region table-region--cv">
   <table aria-labelledby="academic-education">
     <thead>
       <tr>
@@ -49,7 +49,7 @@ redirect_from:
 </div>
 
 <h2 id="professional-experience">Professional Experience</h2>
-<div class="table-region">
+<div class="table-region table-region--cv">
   <table aria-labelledby="professional-experience">
     <thead>
       <tr>
@@ -89,7 +89,7 @@ redirect_from:
 </div>
 
 <h2 id="research-visits">Research Visits</h2>
-<div class="table-region">
+<div class="table-region table-region--cv">
   <table aria-labelledby="research-visits">
     <thead>
       <tr>
